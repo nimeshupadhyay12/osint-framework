@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Expand contributor onboarding with a clearer contribution guide, scoped task and source issue templates, a fuller pull request checklist, and a good-first-issues link in the documentation index.
+- Add Dependabot version updates for the root `pip` ecosystem and `github-actions`, weekly, with no auto-merge. Dependabot pull requests still need tests and review.
 
 ## 0.14.1 - 2026-12-11
 

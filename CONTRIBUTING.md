@@ -127,6 +127,7 @@ If a new source is added, update the source list in the documentation and [READM
 - Include screenshots or a short recording for desktop or UI changes.
 - Do not include unrelated formatting, generated files, or secrets. Do not force-push after review unless a maintainer asks you to.
 - A maintainer will review the change and may ask for tests, a smaller scope, or documentation updates. CI must pass before merge.
+- Dependabot pull requests (`.github/dependabot.yml`) are not auto-merged. Treat them like any other change: run the checks, and review security or advisory-related bumps carefully before merging.
 
 ## Getting help
 
