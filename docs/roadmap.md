@@ -27,7 +27,6 @@ when a safety, evidence-integrity, or maintenance issue is more urgent.
 - Publish the package to PyPI through the trusted-publishing workflow and verify a
   clean install from the published artifact.
 - Add a Linux desktop smoke test to CI, alongside the existing Windows desktop job.
-- Add `osint --version` and a test that the CLI version matches the package version.
 - Document `osint export-schema` and add a test that the exported schema matches the
   Pydantic models.
 - Add a minimal plugin template under `examples/plugins/` with a test.
