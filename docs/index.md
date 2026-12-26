@@ -46,3 +46,4 @@ Evidence-first OSINT collection, tool interoperability, and conservative correla
 - [Issues](https://github.com/nimeshupadhyay12/osint-framework/issues)
 - [Discussions](https://github.com/nimeshupadhyay12/osint-framework/discussions)
 - [Releases](https://github.com/nimeshupadhyay12/osint-framework/releases)
+- [Case plans](case-plans.md)
